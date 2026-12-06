@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 11:47",
+  "updated_at": "2026-12-06 11:08",
   "items": [
     {
       "name": "KOSPI",
@@ -31,9 +31,9 @@
     },
     {
       "name": "금 ($/oz)",
-      "value": "3820.10",
-      "change": "+49.20",
-      "change_pct": "+1.30%",
+      "value": "3783.30",
+      "change": "+12.40",
+      "change_pct": "+0.33%",
       "direction": "up"
     },
     {

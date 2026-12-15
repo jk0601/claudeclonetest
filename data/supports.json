@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 18:24",
+  "updated_at": "2026-12-15 09:46",
   "items": [
     {
       "title": "[서울] 2027년 마을기업 모집 공고",
@@ -50,14 +50,6 @@
       "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6110000%2C6410000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128264"
     },
     {
-      "title": "[서울] 강북구 착한가격업소 지정 신청 공고",
-      "region": "서울",
-      "period": "2026-12-03 ~ 2026-12-14",
-      "organization": "",
-      "summary": "[서울] 강북구 착한가격업소 지정 신청 공고",
-      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6110000%2C6410000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128252"
-    },
-    {
       "title": "[경기] 양평군 2026년 중소기업 온라인 플랫폼 마케팅 지원사업 매력양평몰 입점 기업 모집 공고",
       "region": "경기",
       "period": "예산 소진시까지",
@@ -80,6 +72,14 @@
       "organization": "",
       "summary": "2027년 서울영커리언스 인턴십 참여기업 (사업장ㆍ단체) 모집 수정 공고",
       "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6110000%2C6410000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128214"
+    },
+    {
+      "title": "[경기] 평택시 청년창업 특례보증 및 이차보전 지원 변경 공고",
+      "region": "경기",
+      "period": "예산 소진시까지",
+      "organization": "",
+      "summary": "[경기] 평택시 청년창업 특례보증 및 이차보전 지원 변경 공고",
+      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6110000%2C6410000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128208"
     }
   ]
 }

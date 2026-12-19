@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-19 09:09",
+  "updated_at": "2026-12-20 08:45",
   "items": [
     {
       "name": "KOSPI",
-      "value": "5,153.66",
-      "change": "+113.97",
-      "change_pct": "+2.26%",
-      "direction": "up"
+      "value": "5,150.48",
+      "change": "-3.18",
+      "change_pct": "-0.06%",
+      "direction": "down"
     },
     {
       "name": "S&P 500",
@@ -31,9 +31,9 @@
     },
     {
       "name": "금 ($/oz)",
-      "value": "3675.10",
-      "change": "-59.50",
-      "change_pct": "-1.59%",
+      "value": "3677.90",
+      "change": "-56.70",
+      "change_pct": "-1.52%",
       "direction": "down"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 08:45",
+  "updated_at": "2026-12-21 09:15",
   "items": [
     {
       "name": "KOSPI",
@@ -31,14 +31,14 @@
     },
     {
       "name": "금 ($/oz)",
-      "value": "3677.90",
-      "change": "-56.70",
-      "change_pct": "-1.52%",
-      "direction": "down"
+      "value": "3687.00",
+      "change": "+9.10",
+      "change_pct": "+0.25%",
+      "direction": "up"
     },
     {
       "name": "원/달러 환율",
-      "value": "1,344원",
+      "value": "1,342원",
       "change": "-",
       "change_pct": "-",
       "direction": "flat"

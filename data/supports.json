@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28 14:02",
+  "updated_at": "2026-12-29 00:44",
   "items": [
+    {
+      "title": "[서울ㆍ경기ㆍ인천] 2027년 맞춤형 매력 일자리사업 협약기업 모집 공고",
+      "region": "서울",
+      "period": "2026-12-28 ~ 2027-01-15",
+      "organization": "",
+      "summary": "[서울ㆍ경기ㆍ인천] 2027년 맞춤형 매력 일자리사업 협약기업 모집 공고",
+      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6110000%2C6410000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128562"
+    },
+    {
+      "title": "[경기] 2027년 예비마을기업 지정 연장(변경) 공고",
+      "region": "경기",
+      "period": "2026-12-09 ~ 2026-12-30",
+      "organization": "",
+      "summary": "[경기] 2027년 예비마을기업 지정 연장(변경) 공고",
+      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6110000%2C6410000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128550"
+    },
     {
       "title": "[서울] 2027년 4YFN 연계 IR 참여기업 모집 공고",
       "region": "서울",
@@ -64,22 +80,6 @@
       "organization": "",
       "summary": "[서울] 2027년 1차 서울어워드 우수제품 모집 공고",
       "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6110000%2C6410000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128472"
-    },
-    {
-      "title": "[경기] 남양주시 2027년 서울국제식품산업대전 참가 업체 모집 공고",
-      "region": "서울",
-      "period": "2027-01-08 ~ 2027-02-28",
-      "organization": "",
-      "summary": "[경기] 남양주시 2027년 서울국제식품산업대전 참가 업체 모집 공고",
-      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6110000%2C6410000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128461"
-    },
-    {
-      "title": "[경기] 광명시 2026년 상권친화형 도시조성 지원사업 사업 소상공인 분야 변경 공고",
-      "region": "경기",
-      "period": "세부사업별 상이",
-      "organization": "",
-      "summary": "[경기] 광명시 2026년 상권친화형 도시조성 지원사업 사업 소상공인 분야 변경 공고",
-      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6110000%2C6410000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128395"
     }
   ]
 }

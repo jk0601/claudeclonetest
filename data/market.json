@@ -1,44 +1,44 @@
 {
-  "updated_at": "2026-12-28 09:43",
+  "updated_at": "2026-12-29 12:30",
   "items": [
     {
       "name": "KOSPI",
-      "value": "5,188.67",
-      "change": "-57.76",
-      "change_pct": "-1.10%",
-      "direction": "down"
+      "value": "5,218.17",
+      "change": "+79.08",
+      "change_pct": "+1.54%",
+      "direction": "up"
     },
     {
       "name": "S&P 500",
-      "value": "7,430.93",
-      "change": "+52.49",
-      "change_pct": "+0.71%",
-      "direction": "up"
-    },
-    {
-      "name": "나스닥",
-      "value": "25,187.15",
-      "change": "+158.19",
-      "change_pct": "+0.63%",
-      "direction": "up"
-    },
-    {
-      "name": "반도체(SOX)",
-      "value": "9,743.25",
-      "change": "-88.02",
-      "change_pct": "-0.90%",
+      "value": "7,418.97",
+      "change": "-11.96",
+      "change_pct": "-0.16%",
       "direction": "down"
     },
     {
-      "name": "금 ($/oz)",
-      "value": "3632.70",
-      "change": "-14.00",
+      "name": "나스닥",
+      "value": "25,090.63",
+      "change": "-96.52",
       "change_pct": "-0.38%",
       "direction": "down"
     },
     {
+      "name": "반도체(SOX)",
+      "value": "9,825.07",
+      "change": "+81.82",
+      "change_pct": "+0.84%",
+      "direction": "up"
+    },
+    {
+      "name": "금 ($/oz)",
+      "value": "3620.10",
+      "change": "+17.00",
+      "change_pct": "+0.47%",
+      "direction": "up"
+    },
+    {
       "name": "원/달러 환율",
-      "value": "1,334원",
+      "value": "1,339원",
       "change": "-",
       "change_pct": "-",
       "direction": "flat"
